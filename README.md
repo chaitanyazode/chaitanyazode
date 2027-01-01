@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Hi, I'm Chaitanya!<br><br>🎓 Information Technology Engineering Student<br>💻 Aspiring AI/ML Engineer<br>🐍 Interested in Python, Machine Learning, Deep Learning & Generative AI.<br>🚀 Learning, building projects, and exploring new technologies.<br>🌱 Always curious and open to learning and collaborating!
 
 
